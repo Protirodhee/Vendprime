@@ -1,0 +1,8 @@
+{
+  "name": "Vendprime Operations Analytics",
+  "description": "Sales and Inventory Analysis for Vending Machine Operations dashboard by Vendprime. Monitor real-time telemetry, demand trends, inventory reorder levels, and location performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
